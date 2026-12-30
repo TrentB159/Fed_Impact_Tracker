@@ -4,3 +4,6 @@ requests
 pandas
 regex
 yfinance
+transformers
+datasets
+accelerate

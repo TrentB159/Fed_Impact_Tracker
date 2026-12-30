@@ -3,3 +3,4 @@ fredapi
 requests
 pandas
 regex
+yfinance
